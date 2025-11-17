@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuHalaman_Utama">
+    <property name="title">
+     <string>Halaman Utama</string>
+    </property>
+    <addaction name="actionPegawai"/>
+    <addaction name="actionSurat_Masuk"/>
+    <addaction name="actionSurat_Keluar"/>
+    <addaction name="actionDisposisi"/>
+   </widget>
+   <addaction name="menuHalaman_Utama"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionPegawai">
+   <property name="text">
+    <string>Pegawai</string>
+   </property>
+  </action>
+  <action name="actionSurat_Masuk">
+   <property name="text">
+    <string>Surat Masuk</string>
+   </property>
+  </action>
+  <action name="actionSurat_Keluar">
+   <property name="text">
+    <string>Surat Keluar</string>
+   </property>
+  </action>
+  <action name="actionDisposisi">
+   <property name="text">
+    <string>Disposisi</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
